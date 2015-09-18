@@ -12,23 +12,25 @@ http://mamedev.org/release.php
 - make로 mame64 실행파일을 빌드한다. 
 
 2. Strikers II 롬을 다운로드
-- <http://doperoms.com/roms/mame/s1945ii.zip.html/689168/S1945ii.zip.html>
-- $(MAME)/roms/s1945ii.zip으로 복사
++ <http://doperoms.com/roms/mame/s1945ii.zip.html/689168/S1945ii.zip.html>
+
++ $(MAME)/roms/s1945ii.zip으로 복사
 
 3. 실행 
 + 기본 실행
-    >./mame64
+`>./mame64`
 
 + 속도 옵션. Default는 1.0이다. 4배속으로 실행하는 예
-    >./mame64 -speed 4
+`>./mame64 -speed 4`
 
 + rom을 지정해서 실행.
-    >./mame64 s1945ii
+`>./mame64 s1945ii`
 
 + 터미널 창에서 lua를 사용할 수 있도록.
-    >./mame64 -command
+`>./mame64 -command`
 
 + 디버그 모드로 실행
+
 `>./mame64 -debug `
  
 
