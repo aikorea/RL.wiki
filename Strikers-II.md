@@ -29,7 +29,7 @@ http://mamedev.org/release.php
     >./mame64 -command
 
 + 디버그 모드로 실행
-    >./mame64 -debug 
+`>./mame64 -debug `
  
 
 
