@@ -21,10 +21,13 @@ http://mamedev.org/release.php
 
 + 속도 옵션. Default는 1.0이다. 4배속으로 실행하는 예
     >./mame64 -speed 4
+
 + rom을 지정해서 실행.
     >./mame64 s1945ii
+
 + 터미널 창에서 lua를 사용할 수 있도록.
     >./mame64 -command
+
 + 디버그 모드로 실행
     >./mame64 -debug 
  
