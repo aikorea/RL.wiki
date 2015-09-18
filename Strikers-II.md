@@ -19,6 +19,8 @@
 - $(MAME)/roms/s1945ii.zip으로 복사
 
 ### 실행 
+- 다음과 같이 실행해 본다.   
+`>/ 
 - 기본 실행   
 `>./mame64`
 - 속도 옵션. Default는 1.0이다. 4배속으로 실행하는 예   
@@ -30,5 +32,17 @@
 - 디버그 모드로 실행   
 `>./mame64 -debug `
  
+### 메모리 주소
+- 1P x좌표 : 0601 03a5, 4byte
+- 1P y좌표 : 0601 03af, 4byte
+- 1P x속도 : 0601 03ad, 4byte
+- 1P y좌표 : 0601 03af, 4byte
+
+- 미사일 위치 : 0601 6f78
+- 오브젝트 위치 : 0601 5f6a   
+    - 미사일과 오브젝트를 나타나는데에 16byte를 사용
+    - id(2byte), x-coord(2byte), y-coord(2byte), width(2byte), height(2byte), unknow(6byte)
+
+
 
 
