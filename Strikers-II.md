@@ -1,15 +1,15 @@
-1. 환경구성
-* PC
+### 환경구성
+1. PC
 http://mamedev.org/release.php
 
 * Mac
 - 레파지토리 클론한다. 
-    > git clone https://github.com/mamedev/mame
-- SDL2 라이브러리를 아래 링크에서 SDL2-xxx.dmg를 다운로드한다.
+    > git clone https://github.com/mamedev/mame  
+- SDL2 라이브러리를 아래 링크에서 SDL2-xxx.dmg를 다운로드한다.  
 <https://www.libsdl.org/download-2.0.php>
-- SDL2-xxx.dmg에서 SDL2.framework를 $(HOME)/Library/Frameworks로 복사
-- $(MAME)/makefile을 편집 SDL_FRAMEWORK_PATH = $(HOME)/Library/Frameworks 으로 설정
-- make로 mame64 실행파일을 빌드한다. 
+- SDL2-xxx.dmg에서 SDL2.framework를 $(HOME)/Library/Frameworks로 복사  
+- $(MAME)/makefile을 편집 `SDL_FRAMEWORK_PATH = $(HOME)/Library/Frameworks` 으로 설정  
+- `>make` 로 mame64 실행파일을 빌드한다. 
 
 2. Strikers II 롬을 다운로드
 - <http://doperoms.com/roms/mame/s1945ii.zip.html/689168/S1945ii.zip.html>
