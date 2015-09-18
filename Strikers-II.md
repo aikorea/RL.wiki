@@ -31,6 +31,12 @@
 `>./mame64 -command`
 - 디버그 모드로 실행   
 `>./mame64 -debug `
+
+### 치트 추가
+- [치트파일](https://github.com/aikorea/RL/blob/master/s1945ii.xml)을 `$(MAME)/cheat/s1945ii.xml` 에 복사한다.
+***
+
+<https://github.com/aikorea/RL/blob/master/s1945ii.xml>
  
 ### 메모리 주소
 - 1P x좌표 : 0601 03a5, 4byte
@@ -41,7 +47,6 @@
 - 오브젝트 위치 : 0601 5f6a부터 ~  
     - 미사일과 오브젝트를 나타나는데에 16byte를 사용
     - id(2byte), x-coord(2byte), y-coord(2byte), width(2byte), height(2byte), unknow(6byte)
-
 
 
 
