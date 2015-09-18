@@ -19,8 +19,8 @@
 - $(MAME)/roms/s1945ii.zip으로 복사
 
 ### 실행 
-- 다음과 같이 실행해 본다.   
-`>/ 
+- 다음 명령어 실행이 일반적이다.
+`>/mame64 s1945ii -command -debug -cheat
 - 기본 실행   
 `>./mame64`
 - 속도 옵션. Default는 1.0이다. 4배속으로 실행하는 예   
@@ -31,13 +31,14 @@
 `>./mame64 -command`
 - 디버그 모드로 실행   
 `>./mame64 -debug `
+- 치트를 사용하도록   
+`>./mame64 -cheat`
 
-### 치트 추가
+### 치트
+- 치트는 고정된 메모리 주소에 특정값을 넣을 수 있도록 하는 mame의 기능이다.
+- 롬을 실행시키고 **tab**키를 누르고 cheat메뉴를 선택하자.
 - [치트파일](https://github.com/aikorea/RL/blob/master/s1945ii.xml)을 `$(MAME)/cheat/s1945ii.xml` 에 복사한다.
-***
 
-<https://github.com/aikorea/RL/blob/master/s1945ii.xml>
- 
 ### 메모리 주소
 - 1P x좌표 : 0601 03a5, 4byte
 - 1P y좌표 : 0601 03af, 4byte
