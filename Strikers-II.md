@@ -6,7 +6,7 @@ http://mamedev.org/release.php
 
 * Mac
 - 레파지토리 클론한다. 
-`> git clone https://github.com/mamedev/mame
+    > git clone https://github.com/mamedev/mame
 - SDL2 라이브러리를 아래 링크에서 SDL2-xxx.dmg를 다운로드한다.
 https://www.libsdl.org/download-2.0.php
 - SDL2-xxx.dmg에서 SDL2.framework를 $(HOME)/Library/Frameworks로 복사
@@ -19,18 +19,16 @@ https://www.libsdl.org/download-2.0.php
 
 3. 실행 
 - 기본 실행
->./mame64
-- 한줄요약 실행
->./mame64 s1945ii -command -debug 
+    >./mame64
 
 - 속도 옵션. Default는 1.0이다. 4배속으로 실행하는 예
->./mame64 -speed 4
+    >./mame64 -speed 4
 - rom을 지정해서 실행.
->./mame64 s1945ii
+    >./mame64 s1945ii
 - 터미널 창에서 lua를 사용할 수 있도록.
->./mame64 -command
+    >./mame64 -command
 - 디버그 모드로 실행
->./mame64 -debug 
+    >./mame64 -debug 
  
 
 
