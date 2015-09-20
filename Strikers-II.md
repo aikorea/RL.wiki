@@ -20,7 +20,7 @@
 
 ### 실행 
 - 다음 명령어 실행이 일반적이다.
-`>/mame64 s1945ii -command -debug -cheat
+`>/mame64 s1945ii -console -debug -cheat
 - 기본 실행   
 `>./mame64`
 - 속도 옵션. Default는 1.0이다. 4배속으로 실행하는 예   
@@ -28,7 +28,7 @@
 - rom을 지정해서 실행.   
 `>./mame64 s1945ii`
 - 터미널 창에서 lua를 사용할 수 있도록.   
-`>./mame64 -command`
+`>./mame64 -console`
 - 디버그 모드로 실행   
 `>./mame64 -debug `
 - 치트를 사용하도록   
