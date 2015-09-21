@@ -47,7 +47,7 @@
 - 미사일 위치 : 0601 6f78부터 ~
 - 오브젝트 위치 : 0601 5f6a부터 ~  
     - 미사일과 오브젝트를 나타나는데에 16byte를 사용
-    - id(2byte), x-coord(2byte), y-coord(2byte), width(2byte), height(2byte), unknow(6byte)
+    - id(2byte), x-coord(2byte), y-coord(2byte), width(2byte), height(2byte), unknown(6byte)
 
 
 
