@@ -49,6 +49,8 @@
     - 미사일과 오브젝트를 나타나는데에 16byte를 사용
     - function-pointer(4byte), x-coord(2byte), y-coord(2byte), width(2byte), height(2byte), unknown(4byte)
     - hit-box가 check되면 function-pointer가 가르키는 function을 실행시킨다.
+- 적군 미사일 개수 : 0601 8ecc(2byte)
+- 아군 미사일 개수 : 0601 90d0(2byte)
 
 
 
